@@ -25,9 +25,11 @@ variable "az_count" {
   default     = 2
 }
 
+# Free Plan accounts may only launch free-tier-eligible types (check with:
+# aws ec2 describe-instance-types --filters Name=free-tier-eligible,Values=true).
 variable "node_instance_type" {
   type    = string
-  default = "t3.large"
+  default = "m7i-flex.large"
 }
 
 variable "node_desired" {
