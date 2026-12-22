@@ -7,6 +7,7 @@ resources:
   - discovery-server/service.yaml
   - api-gateway/deployment.yaml
   - api-gateway/service.yaml
+  - api-gateway/ingress.yaml
   - customers-service/deployment.yaml
   - customers-service/service.yaml
   - visits-service/deployment.yaml
