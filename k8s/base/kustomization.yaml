@@ -16,3 +16,9 @@ resources:
   - vets-service/service.yaml
   - admin-server/deployment.yaml
   - admin-server/service.yaml
+  - monitoring/prometheus.yaml
+
+configMapGenerator:
+  - name: prometheus-config
+    files:
+      - prometheus.yml=monitoring/prometheus.yml
