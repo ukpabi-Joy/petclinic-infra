@@ -52,7 +52,8 @@ spec:
             periodSeconds: 15
           volumeMounts:
             - name: config
-              mountPath: /etc/prometheus
+              mountPath: /etc/prometheus/prometheus.yml
+              subPath: prometheus.yml
             - name: data
               mountPath: /prometheus
       volumes:

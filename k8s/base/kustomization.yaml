@@ -17,8 +17,21 @@ resources:
   - admin-server/deployment.yaml
   - admin-server/service.yaml
   - monitoring/prometheus.yaml
+  - monitoring/grafana.yaml
 
 configMapGenerator:
   - name: prometheus-config
     files:
       - prometheus.yml=monitoring/prometheus.yml
+  - name: grafana-ini
+    files:
+      - grafana.ini=monitoring/grafana.ini
+  - name: grafana-datasources
+    files:
+      - datasources.yml=monitoring/grafana-datasources.yml
+  - name: grafana-dashboard-provider
+    files:
+      - dashboards.yml=monitoring/grafana-dashboard-provider.yml
+  - name: grafana-dashboards
+    files:
+      - grafana-petclinic-dashboard.json=monitoring/grafana-petclinic-dashboard.json
