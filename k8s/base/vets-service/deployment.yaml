@@ -53,6 +53,9 @@ spec:
         - name: vets-service
           image: vets-service
           imagePullPolicy: Always
+          env:
+            - name: EUREKA_INSTANCE_PREFER_IP_ADDRESS
+              value: "true"
           ports:
             - name: http
               containerPort: 8083
