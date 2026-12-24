@@ -7,3 +7,8 @@ output "repository_urls" {
   description = "Full repository address for each service."
   value       = { for name, repo in aws_ecr_repository.service : name => repo.repository_url }
 }
+
+output "github_actions_role_arn" {
+  description = "Set as the AWS_ROLE_ARN variable in the app repo."
+  value       = try(aws_iam_role.github_actions[0].arn, null)
+}

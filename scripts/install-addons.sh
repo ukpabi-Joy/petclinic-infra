@@ -45,6 +45,8 @@ kubectl apply -n argocd --server-side --force-conflicts \
 kubectl rollout status deployment/argocd-server -n argocd --timeout=300s
 
 echo
+echo "NEXT STEP: run scripts/deploy-app.sh (nothing is deployed yet)."
+echo
 echo "Done. Argo CD admin password:"
 echo "  kubectl -n argocd get secret argocd-initial-admin-secret -o jsonpath='{.data.password}' | base64 -d; echo"
 echo "Open the UI (leave running):"

@@ -24,3 +24,9 @@ variable "images_to_keep" {
   type        = number
   default     = 10
 }
+
+variable "github_repo" {
+  description = "GitHub repo (owner/name) allowed to push images, e.g. ukpabi-Joy/spring-petclinic-microservices. Empty skips the pipeline role."
+  type        = string
+  default     = ""
+}
