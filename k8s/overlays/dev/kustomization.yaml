@@ -7,22 +7,22 @@ resources:
 images:
   - name: config-server
     newName: 502147242878.dkr.ecr.eu-north-1.amazonaws.com/spring-petclinic-config-server
-    newTag: latest
+    newTag: c8fae31
   - name: discovery-server
     newName: 502147242878.dkr.ecr.eu-north-1.amazonaws.com/spring-petclinic-discovery-server
-    newTag: latest
+    newTag: c8fae31
   - name: api-gateway
     newName: 502147242878.dkr.ecr.eu-north-1.amazonaws.com/spring-petclinic-api-gateway
-    newTag: latest
+    newTag: c8fae31
   - name: customers-service
     newName: 502147242878.dkr.ecr.eu-north-1.amazonaws.com/spring-petclinic-customers-service
-    newTag: latest
+    newTag: c8fae31
   - name: visits-service
     newName: 502147242878.dkr.ecr.eu-north-1.amazonaws.com/spring-petclinic-visits-service
-    newTag: latest
+    newTag: c8fae31
   - name: vets-service
     newName: 502147242878.dkr.ecr.eu-north-1.amazonaws.com/spring-petclinic-vets-service
-    newTag: latest
+    newTag: c8fae31
   - name: admin-server
     newName: 502147242878.dkr.ecr.eu-north-1.amazonaws.com/spring-petclinic-admin-server
-    newTag: latest
+    newTag: c8fae31
