@@ -22,7 +22,7 @@ images:
     newTag: c8fae31
   - name: vets-service
     newName: 502147242878.dkr.ecr.eu-north-1.amazonaws.com/spring-petclinic-vets-service
-    newTag: c8fae31
+    newTag: 598e4eb
   - name: admin-server
     newName: 502147242878.dkr.ecr.eu-north-1.amazonaws.com/spring-petclinic-admin-server
     newTag: c8fae31
